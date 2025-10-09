@@ -9,7 +9,7 @@ const adminRoute = require('./Routes/AdminRoute')
 dotenv.config()
 app.use(express.json())
 app.use(cors({
-    origin: ['http://localhost:5173', 'https://netflix-frontend-jade.vercel.app/','https://netflix-clone-nccc.onrender.com'], 
+    origin: ['http://localhost:5173', 'https://netflix-frontend-jade.vercel.app/','https://netflix-backend-3-u4wj.onrender.com'], 
     credentials: true,
      methods: ['GET', 'POST', 'PUT', 'PATCH', 'DELETE'],
     allowedHeaders: ["Content-Type", "Authorization"]
